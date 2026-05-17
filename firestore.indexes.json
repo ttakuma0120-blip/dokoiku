@@ -1,0 +1,21 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "crowding_reports",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "facility_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "parent_reviews",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "facility_id", "order": "ASCENDING" },
+        { "fieldPath": "created_at", "order": "DESCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

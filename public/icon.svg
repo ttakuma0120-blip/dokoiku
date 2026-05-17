@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" rx="115" fill="#1B3828"/>
+
+  <!-- Subtle texture ring -->
+  <circle cx="256" cy="256" r="210" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="40"/>
+
+  <!-- Location pin - warm white -->
+  <path d="M256 112C192 112 140 164 140 228C140 292 256 400 256 400C256 400 372 292 372 228C372 164 320 112 256 112Z" fill="#FDFAF6"/>
+
+  <!-- Pin inner fill - kaki -->
+  <circle cx="256" cy="222" r="52" fill="#E85D3A"/>
+
+  <!-- Small white dot in pin center -->
+  <circle cx="256" cy="222" r="20" fill="#FDFAF6" opacity="0.9"/>
+
+  <!-- Three small dots below pin - family representation -->
+  <circle cx="222" cy="352" r="10" fill="#4A8C5C" opacity="0.8"/>
+  <circle cx="256" cy="362" r="13" fill="#4A8C5C" opacity="0.9"/>
+  <circle cx="290" cy="352" r="10" fill="#4A8C5C" opacity="0.8"/>
+</svg>
